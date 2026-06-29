@@ -1,56 +1,197 @@
-<div align="center">
-
 # Mantosh Kumar
 
-**Building agentic AI systems — one graph at a time.**
+### Senior Software Engineer → AI Engineer / Architect
 
-*AI Engineer · LangGraph · Multi-Agent Architectures · Observability*
+**Building scalable distributed systems, cloud-native platforms, and agentic AI applications.**
 
-</div>
-
----
-
-### About
-
-I work on production-grade agentic AI — systems that plan, act, reflect, and correct themselves. My current focus is [LangGraph](https://github.com/langchain-ai/langgraph): building graphs that loop, branch, fan out in parallel, and hand control back to humans when it matters.
-
-Everything I build is instrumented with [Langfuse](https://langfuse.com) — because an agent you can't observe is an agent you can't trust.
+*Agentic AI · Distributed Systems · Cloud Architecture · Blockchain · Full Stack Engineering*
 
 ---
 
-### What I'm building
+## About Me
 
-**[agentic-ai](https://github.com/mantkuma/agentic-ai)** — A progressive series of 10 hands-on LangGraph projects, from a stateful chatbot to a parallelised research pipeline with full Langfuse tracing.
+I am a Senior Software Engineer with 7+ years of experience designing and building production-grade systems across fintech, cloud infrastructure, distributed systems, and AI.
 
-| # | Project | Core concept |
-|---|---------|-------------|
-| 01 | Q&A Chatbot with Memory | `StateGraph`, `add_messages` reducer |
-| 02 | Tool-Calling ReAct Agent | `ToolNode`, conditional edges |
-| 03 | Web Research Agent | Loop + exit condition, state accumulation |
-| 04 | RAG Document Q&A | Retrieval node, fallback routing |
-| 05 | Multi-Agent Supervisor | Subgraphs, `Command`-based routing |
-| 06 | Human-in-the-Loop | `interrupt()`, `SqliteSaver` checkpoints |
-| 07 | Self-Correcting Agent | Reflection loop, iteration counter |
-| 08 | Parallel Fan-out Research | `Send` API, fan-out → fan-in |
-| 09 | Customer Support Bot | Multi-branch routing, escalation |
-| 10 | Persistent Sessions | Checkpoint resume, time-travel debug |
+My engineering journey started with backend systems, microservices, and scalable cloud platforms using Python, Node.js, Java, AWS, Kubernetes, Kafka, and Redis. Today, my focus is on building intelligent systems powered by LLMs, AI agents, and graph-based orchestration.
 
----
+Currently, I am deeply focused on:
 
-### Stack
+* Agentic AI systems
+* Multi-agent architectures
+* LLM orchestration
+* RAG pipelines
+* AI observability
+* Blockchain systems
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Langfuse](https://img.shields.io/badge/Langfuse-FF6C37?style=flat-square&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white)
+I enjoy solving complex engineering problems involving scale, reliability, performance, and intelligent automation.
 
 ---
 
-### GitHub stats
+## Current Focus
 
-<div align="center">
+### Agentic AI & LLM Engineering
 
-![Mantosh's GitHub stats](https://github-readme-stats.vercel.app/api?username=mantkuma&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true)
+Building production-grade AI systems that can:
 
-</div>
+* Plan
+* Reason
+* Use tools
+* Reflect
+* Self-correct
+* Collaborate across multiple agents
+
+Current stack:
+
+* Python
+* LangGraph
+* LangChain
+* Langfuse
+* Groq
+* OpenAI APIs
+
+---
+
+## Featured Project
+
+### agentic-ai
+
+A progressive hands-on series of 10 LangGraph projects covering fundamental to advanced agent architectures.
+
+| #  | Project                  | Core Concept                  |
+| -- | ------------------------ | ----------------------------- |
+| 01 | Q&A Chatbot with Memory  | StateGraph, reducers          |
+| 02 | Tool-Calling ReAct Agent | ToolNode, conditional routing |
+| 03 | Web Research Agent       | Loops + state accumulation    |
+| 04 | RAG Document Q&A         | Retrieval pipelines           |
+| 05 | Multi-Agent Supervisor   | Subgraphs, Command routing    |
+| 06 | Human-in-the-Loop        | Interrupt + checkpoints       |
+| 07 | Self-Correcting Agent    | Reflection loops              |
+| 08 | Parallel Research Agent  | Fan-out / Fan-in              |
+| 09 | Customer Support Agent   | Escalation routing            |
+| 10 | Persistent Sessions      | Resume + time-travel          |
+
+### Key Areas
+
+* State management
+* Memory
+* Tool orchestration
+* Parallel execution
+* Human oversight
+* Agent observability
+
+Repository: https://github.com/mantkuma/agentic-ai
+
+---
+
+## Engineering Experience
+
+### Backend & Distributed Systems
+
+* Microservices architecture
+* Event-driven systems
+* High-throughput messaging pipelines
+* Distributed caching
+* Async processing systems
+
+Worked with:
+
+* Kafka
+* RabbitMQ
+* Redis
+* REST APIs
+* gRPC
+
+---
+
+### Cloud & DevOps
+
+Experienced in building and deploying cloud-native systems on AWS.
+
+Core services:
+
+* EC2
+* EKS
+* Lambda
+* RDS
+* S3
+
+DevOps:
+
+* Docker
+* Kubernetes
+* Jenkins
+* GitLab CI/CD
+
+---
+
+### Blockchain Development
+
+Interested in blockchain protocols and decentralized systems.
+
+Exploring:
+
+* Ethereum
+* Solidity
+* Smart Contracts
+* NFTs
+* DeFi
+* Solana
+* Move ecosystem
+
+---
+
+## Tech Stack
+
+### Languages
+
+* Python
+* JavaScript
+* TypeScript
+* Java
+* Go
+
+### Backend
+
+* Node.js
+* Spring Boot
+* FastAPI
+
+### Frontend
+
+* React
+* Angular
+
+### AI / ML
+
+* LangGraph
+* LangChain
+* RAG
+* LLM Agents
+* Vector Databases
+
+### Infra
+
+* AWS
+* Docker
+* Kubernetes
+
+### Databases
+
+* PostgreSQL
+* MySQL
+* MongoDB
+* Redis
+
+---
+
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mantkuma\&show_icons=true\&theme=github_dark\&hide_border=true)
+
+---
+
+## Connect
+
+* GitHub: https://github.com/mantkuma
+* LinkedIn: Add your LinkedIn profile
+* Email: Add your professional email
